@@ -1,0 +1,1 @@
+TODO: uzitocny obsah wiki z `https://github.com/scscgit/ag/wiki` sem mozeme skopirovat
